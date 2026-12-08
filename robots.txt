@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://statistica.by/sitemap.xml
+Host: https://statistica.by
